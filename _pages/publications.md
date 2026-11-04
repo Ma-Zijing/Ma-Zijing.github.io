@@ -34,22 +34,22 @@ author_profile: true
     <h2 id="journal">Journal</h2>
     <ul class="publication-list">
       <li class="publication-entry">
-        <h3 class="publication-title"><span class="publication-venue-tag">TMC 2022</span><span class="publication-title-text">RF-Siamese: Approaching Accurate RFID Gesture Recognition With One Sample</span></h3>
+        <h3 class="publication-title"><span class="publication-venue-tag">TMC</span><span class="publication-title-text">RF-Siamese: Approaching Accurate RFID Gesture Recognition With One Sample</span></h3>
         <p class="publication-authors"><strong>Zijing Ma</strong>, Shigeng Zhang, Jia Liu, Xuan Liu, Weiping Wang, Jianxin Wang, Song Guo</p>
         <p class="publication-meta"><span class="publication-venue">IEEE Transactions on Mobile Computing</span> <a class="publication-pdf" href="{{ '/publications/RF-Siamese.pdf' | relative_url | uri_escape }}" aria-label="PDF: RF-Siamese: Approaching Accurate RFID Gesture Recognition With One Sample">PDF</a></p>
       </li>
       <li class="publication-entry">
-        <h3 class="publication-title"><span class="publication-venue-tag">TMC 2022</span><span class="publication-title-text">Real-time and Accurate Gesture Recognition with Commercial RFID Devices</span></h3>
+        <h3 class="publication-title"><span class="publication-venue-tag">TMC</span><span class="publication-title-text">Real-time and Accurate Gesture Recognition with Commercial RFID Devices</span></h3>
         <p class="publication-authors">Shigeng Zhang, <strong>Zijing Ma</strong>, Chengwei Yang, Xiaoyan Kui, Xuan Liu, Weiping Wang, Jianxin Wang, Song Guo</p>
         <p class="publication-meta"><span class="publication-venue">IEEE Transactions on Mobile Computing</span> <a class="publication-pdf" href="{{ '/publications/Real-time_and_Accurate_Gesture_Recognition_with_Commercial_RFID_Devices.pdf' | relative_url | uri_escape }}" aria-label="PDF: Real-time and Accurate Gesture Recognition with Commercial RFID Devices">PDF</a></p>
       </li>
       <li class="publication-entry">
-        <h3 class="publication-title"><span class="publication-venue-tag">TMC 2022</span><span class="publication-title-text">Hearme: Accurate and real-time lip reading based on commercial RFID devices</span></h3>
+        <h3 class="publication-title"><span class="publication-venue-tag">TMC</span><span class="publication-title-text">Hearme: Accurate and real-time lip reading based on commercial RFID devices</span></h3>
         <p class="publication-authors">Shigeng Zhang, <strong>Zijing Ma</strong>, Kaixuan Lu, Xuan Liu, Jia Liu, Song Guo, Albert Y Zomaya, Jian Zhang, Jianxin Wang</p>
         <p class="publication-meta"><span class="publication-venue">IEEE Transactions on Mobile Computing</span> <a class="publication-pdf" href="{{ '/publications/HearMe_Accurate_and_Real-time_Lip_Reading_based_on_Commercial_RFID_Devices.pdf' | relative_url | uri_escape }}" aria-label="PDF: Hearme: Accurate and real-time lip reading based on commercial rfid devices">PDF</a></p>
       </li>
       <li class="publication-entry">
-        <h3 class="publication-title"><span class="publication-venue-tag">CSIS 2020</span><span class="publication-title-text">Energy-efficient non-linear k-barrier coverage in mobile sensor network</span></h3>
+        <h3 class="publication-title"><span class="publication-venue-tag">CSIS</span><span class="publication-title-text">Energy-efficient non-linear k-barrier coverage in mobile sensor network</span></h3>
         <p class="publication-authors"><strong>Zijing Ma</strong>, Shuangjuan Li, Longkun Guo, Guohua Wang</p>
         <p class="publication-meta"><span class="publication-venue">Computer Science and Information Systems</span> <a class="publication-pdf" href="{{ '/publications/Energy-efficient non-linear k-barrier coverage in mobile sensor network.pdf' | relative_url | uri_escape }}" aria-label="PDF: Energy-efficient non-linear k-barrier coverage in mobile sensor network">PDF</a></p>
       </li>
