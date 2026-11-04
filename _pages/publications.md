@@ -12,14 +12,14 @@ author_profile: true
     <h2 id="conference">Conference</h2>
     <ul class="publication-list">
       <li class="publication-entry">
-        <h3 class="publication-title">Concept Drifts, Detector Evolves: Malware Detection Made Easy with LLMalware</h3>
+        <h3 class="publication-title"><strong>RAID 2026</strong> Concept Drifts, Detector Evolves: Malware Detection Made Easy with LLMalware</h3>
         <p class="publication-authors"><strong>Zijing Ma</strong>, Leming Shen, Xinyu Huang, Kai Zhou, Yuanqing Zheng</p>
-        <p class="publication-meta"><span class="publication-venue-tag">RAID 2026</span><span class="publication-venue">International Symposium on Research in Attacks, Intrusions and Defenses</span> <a class="publication-pdf" href="{{ '/publications/LLMalware_RAID2026.pdf' | relative_url | uri_escape }}" aria-label="PDF: Concept Drifts, Detector Evolves: Malware Detection Made Easy with LLMalware">PDF</a></p>
+        <p class="publication-meta"><span class="publication-venue">International Symposium on Research in Attacks, Intrusions and Defenses</span> <a class="publication-pdf" href="{{ '/publications/LLMalware_RAID2026.pdf' | relative_url | uri_escape }}" aria-label="PDF: Concept Drifts, Detector Evolves: Malware Detection Made Easy with LLMalware">PDF</a></p>
       </li>
       <li class="publication-entry">
-        <h3 class="publication-title">Exact algorithms for barrier coverage with line-based deployed rotatable directional sensors</h3>
+        <h3 class="publication-title"><strong>WCNC 2020</strong> Exact algorithms for barrier coverage with line-based deployed rotatable directional sensors</h3>
         <p class="publication-authors"><strong>Zijing Ma</strong>, Shuangjuan Li, Dong Huang</p>
-        <p class="publication-meta"><span class="publication-venue-tag">WCNC 2020</span><span class="publication-venue">IEEE Wireless Communications and Networking Conference</span> <a class="publication-pdf" href="{{ '/publications/Exact algorithms for barrier coverage with line-based deployed rotatable directional sensors.pdf' | relative_url | uri_escape }}" aria-label="PDF: Exact algorithms for barrier coverage with line-based deployed rotatable directional sensors">PDF</a></p>
+        <p class="publication-meta"><span class="publication-venue">IEEE Wireless Communications and Networking Conference</span> <a class="publication-pdf" href="{{ '/publications/Exact algorithms for barrier coverage with line-based deployed rotatable directional sensors.pdf' | relative_url | uri_escape }}" aria-label="PDF: Exact algorithms for barrier coverage with line-based deployed rotatable directional sensors">PDF</a></p>
       </li>
     </ul>
   </section>
@@ -60,9 +60,9 @@ author_profile: true
     <h2 id="workshop-poster-demo">Workshop, Poster, and Demo</h2>
     <ul class="publication-list">
       <li class="publication-entry">
-        <h3 class="publication-title">LLMalware: An LLM-Powered Robust and Efficient Android Malware Detection Framework</h3>
+        <h3 class="publication-title"><strong>CCS Poster 2025</strong> LLMalware: An LLM-Powered Robust and Efficient Android Malware Detection Framework</h3>
         <p class="publication-authors"><strong>Zijing Ma</strong>, Leming Shen, Xinyu Huang, Yuanqing Zheng</p>
-        <p class="publication-meta"><span class="publication-venue-tag">CCS Poster 2025</span><span class="publication-venue">ACM Conference on Computer and Communications Security</span></p>
+        <p class="publication-meta"><span class="publication-venue">ACM Conference on Computer and Communications Security</span></p>
       </li>
     </ul>
   </section>
