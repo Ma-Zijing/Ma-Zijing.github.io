@@ -93,6 +93,11 @@
   font-weight: 600;
 }
 
+#main.publications-layout .publication-title .publication-venue-tag {
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+
 #main.publications-layout .publication-venue {
   color: #56636a;
   font-style: italic;
