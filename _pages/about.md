@@ -47,12 +47,6 @@ where I was advised by Associate Professor Shuangjuan Li.
   <li>Mobile Security</li>
 </ul>
 
-
-
-<!-- ## CV
-My latest CV is [here](https://ma-zijing.github.io/file/My_Curriculum_Vitae.pdf). -->
-
-
 # News
 
 <ul class="home-news">
